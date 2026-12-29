@@ -1,7 +1,7 @@
 {
- "version": "2.0.0",
+ "version": "2.0.1",
  "base": "1.9.0",
- "file": "richa-2.0.0.gz",
- "sha256": "efb9aebd1a8aeb8ecd98feb6b02b101d57f2a4f0db19245e7eaddd715a357fb8",
- "what": "नई ऋचा: आज, कल और अपकमिंग क्लास, Sonnet 5.6 का दिमाग, अपने आप अपडेट"
+ "file": "richa-2.0.1.gz",
+ "sha256": "db37f276c4b40c9d81c9d1d174e9c9c4df71944764db27177b0f55f82ac82c71",
+ "what": "फोन से स्टेटस पूछना"
 }
