@@ -1,7 +1,7 @@
 {
- "version": "2.0.3",
+ "version": "2.0.4",
  "base": "1.9.0",
- "file": "richa-2.0.3.gz",
- "sha256": "4bbd20003d1b7666afaa7dec04a76916b689b31ed6080c4a711bea31d829f8a6",
- "what": "Ultra का अलग टैब, आपस की बात पर चुप, कुछ देर न सुनना"
+ "file": "richa-2.0.4.gz",
+ "sha256": "cbdbfafa5d214147a13fa03132a93e2b3d3b9bfbcf94fa5f9b546719c02a5e43",
+ "what": "एक बटन से क्लास का सेटअप"
 }
