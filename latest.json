@@ -1,7 +1,7 @@
 {
- "version": "2.0.1",
+ "version": "2.0.2",
  "base": "1.9.0",
- "file": "richa-2.0.1.gz",
- "sha256": "db37f276c4b40c9d81c9d1d174e9c9c4df71944764db27177b0f55f82ac82c71",
- "what": "फोन से स्टेटस पूछना"
+ "file": "richa-2.0.2.gz",
+ "sha256": "a7ac578fc39ed231e7de027e6e6531ff901c534e93f1ae2b8721d204effdbf3f",
+ "what": "हर क्लास के नीचे करियरविल के सारे बैच के नाम"
 }
