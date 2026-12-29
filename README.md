@@ -1,2 +1,3 @@
-# richa-updates
-Richa app updates
+# ऋचा के अपडेट
+
+ऋचा ऐप यहाँ से अपना नया कोड लेती है। `latest.json` में सबसे नया वर्ज़न है।
