@@ -1,7 +1,7 @@
 {
- "version": "2.0.4",
+ "version": "2.0.5",
  "base": "1.9.0",
- "file": "richa-2.0.4.gz",
- "sha256": "cbdbfafa5d214147a13fa03132a93e2b3d3b9bfbcf94fa5f9b546719c02a5e43",
- "what": "एक बटन से क्लास का सेटअप"
+ "file": "richa-2.0.5.gz",
+ "sha256": "56f8b7155ef0cc031d39b292554ec9203e38d7185b05427aefb4e743ec08da10",
+ "what": "कल की क्लास विद्याग्राम पर खुद लगाना"
 }
