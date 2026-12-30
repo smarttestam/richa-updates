@@ -1,7 +1,7 @@
 {
- "version": "2.3.0",
+ "version": "2.4.0",
  "base": "1.9.0",
- "file": "richa-2.3.0.gz",
- "sha256": "9e9bc641679efb964ac04b9ee35002eb5856401f85fdda98b61c6e4d17dfadab",
- "what": "दिमाग दूसरे कंप्यूटर में एक कोड से, टीम का कोड स्क्रीन पर"
+ "file": "richa-2.4.0.gz",
+ "sha256": "4fe4199aff7cbb53b276658632b9f6cf3a38e3b9c36883266a2005eaa43bec39",
+ "what": "करियरविल का नया मैसेज: OBS में URL और key, क्लास चुनना, Show In App"
 }
