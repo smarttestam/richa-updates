@@ -1,7 +1,7 @@
 {
- "version": "2.5.4",
+ "version": "2.5.5",
  "base": "1.9.0",
- "file": "richa-2.5.4.gz",
- "sha256": "4857dadaa973604abc8b9d7cad9cdaa3c5701f351bca14a22664626e633813af",
- "what": "Edited सिर्फ Infinity में, वीडियो खुद लगाना, vd न मिले तो सही वजह, बोला हुआ बैच पहचानना"
+ "file": "richa-2.5.5.gz",
+ "sha256": "bf4b5a4394df8ff4a57609d427c11ba5340c970c677a565412252971f8fa0a52",
+ "what": "vd की URL और key हर हाल में खुद भरना: बटन न मिले तो OBS को एक बार बंद-चालू करके"
 }
